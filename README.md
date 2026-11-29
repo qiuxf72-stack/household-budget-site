@@ -1,5 +1,9 @@
 # HomeBudget — Household Budget Tracker
 
+[![make.fun bounty](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/qiuxf72-stack/household-budget-site/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/qiuxf72-stack/household-budget-site/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+
 Entry for the make.fun bounty **“Make the best household budget site”**
 (`best-household-budget-site-20261126-1457`): $50, 10 places × $5,
 entries close **2026-11-29 14:57 UTC (22:57 Beijing)**.
@@ -72,33 +76,31 @@ under the 256 KiB cap. `shots.json` records the view each was taken of.
   competition whose scorer is not published in the kit (the CLI says the
   house grades it server-side).
 
-## Submit (for the person running this, not yet done)
+## Submit (status 2026-11-29 morning)
 
 What is already in place:
 
-- make.fun account **@qiu-xf** (qiu xf, signed in via Google
-  qiuxf72@gmail.com) — logged in 2026-11-28.
+- make.fun account **@bright-beacon-27-3271** (wallet login in Phantom,
+  wallet `CU9kfx9GvUqk2CNtYzrDBZ91yBH9dG2oHjcWF9EGnYZf`). This is the
+  submitting account; the earlier Google account @qiu-xf is empty.
+- Public GitHub repository https://github.com/qiuxf72-stack/household-budget-site
+  (created 2026-11-28, MIT LICENSE, main branch).
+- Claim file `.makefun/owner.json` with the wallet address above, so the
+  repo is proven to belong to the submitting wallet account.
 - This repository content, built 2026-11-28 night, session started after
   the competition opened (2026-11-26 22:57 Beijing), so the
   `thinking_in_window` rule is satisfied.
 
 What is still missing before submitting:
 
-1. **A public GitHub repository** owned by the account holder, created
-   after the competition opened (2026-11-26 22:57 Beijing), under an
-   OSI-approved license (MIT `LICENSE` is included). Push this directory
-   as the repo root (`main.ts` at the root).
-2. **A Solana wallet on the make.fun account** (the payout wallet that
-   signs the entry). make.fun links a wallet from an installed Solana
-   wallet extension in the browser; it does not create one.
-3. **Transcript bundle**: the entry needs a bundle of the agent sessions
+1. **Transcript bundle**: the entry needs a bundle of the agent sessions
    that built it (`node cli/makefun.mjs bundle` from the unpacked kit).
    This build ran in a subagent session — run `bundle --dry-run` first
    and confirm it finds this session. If the kit cannot find the session
    log, the entry can only be handed over, and for this bounty a
    handed-over entry is ranked but takes **no paid place**
    (`handed_over_places: none`). Do not submit until `check` passes.
-4. Run the kit's pre-submit checks, then submit before
+2. Run the kit's pre-submit checks, then submit before
    **2026-11-29 22:57 Beijing** (max 10 submissions/day, 20 total;
    the last submission before the deadline is the final entry).
 
